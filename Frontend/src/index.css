@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* ── Rendu HTML riche (conseils agricoles) ── */
+.rich-content h1, .rich-content h2, .rich-content h3 {
+  font-weight: 700 !important;
+  color: #1f2937 !important;
+  margin-top: 1rem !important;
+  margin-bottom: 0.25rem !important;
+}
+.rich-content h1 { font-size: 1.125rem !important; }
+.rich-content h2 { font-size: 1rem !important; }
+.rich-content h3 { font-size: 0.925rem !important; }
+.rich-content p  { margin-bottom: 0.5rem !important; }
+.rich-content strong, .rich-content b { font-weight: 700 !important; color: #1f2937 !important; }
+.rich-content em, .rich-content i { font-style: italic !important; }
+.rich-content u  { text-decoration: underline !important; }
+.rich-content ul { list-style-type: disc !important; padding-left: 1.25rem !important; margin-bottom: 0.5rem !important; }
+.rich-content ol { list-style-type: decimal !important; padding-left: 1.25rem !important; margin-bottom: 0.5rem !important; }
+.rich-content li { display: list-item !important; margin-bottom: 0.2rem !important; }
